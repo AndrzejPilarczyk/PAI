@@ -1,0 +1,63 @@
+.container{
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template: 
+    'header header header header'
+    'nav section section aside'
+    'nav section section aside'
+    'nav section section aside'
+    'footer footer footer footer';
+}
+
+header{
+    grid-area: header;
+    height: 200px;
+    background-color: red;
+}
+
+nav{
+    grid-area: nav;
+    height: 400px;
+    background-color: blue;
+}
+
+aside{
+    grid-area: aside;
+    height: 400px;
+    background-color: green;
+}
+
+footer{
+    grid-area: footer;
+    height: 200px;
+    background-color: orange;
+}
+
+.seContainer{
+    display: grid;
+    grid-area: section;
+    grid-template-columns: 25% 25%;
+    grid-template: 
+    'mheader mheader'
+    'marticle marticle'
+    'marticle marticle'
+    'mfooter mfooter'
+}
+
+.mHeader{
+    grid-area: mheader;
+    height: 200px;
+    background-color: rgb(145, 145, 145);
+}
+
+.mArticle{
+    grid-area: marticle;
+    height: 400px;
+    background-color: rgb(179, 179, 179);
+}
+
+.mFooter{
+    grid-area: mfooter;
+    height: 200px;
+    background-color: rgb(211, 211, 211);
+}
